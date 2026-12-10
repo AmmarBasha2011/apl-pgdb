@@ -1,20 +1,20 @@
 {
-  "name": "pgdb",
-  "package": "pgdb",
-  "version": "1.0.0",
-  "title": "مكتبة pgdb للغة APL",
-  "description": "مكتبة pgdb للغة APL. كلمات عربية للغة APL تلف حزمة pgdb.",
-  "entry": "pgdb_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pgdb"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pgdb"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pgdb"
+ "name": "pgdb",
+ "package": "pgdb",
+ "version": "1.0.0",
+ "title": "مكتبة pgdb للغة APL",
+ "description": "غلاف بسيط لقواعد PostgreSQL بأسماء عربية: الاتصال والصفوف والأخطاء.",
+ "entry": "pgdb_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pgdb"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pgdb"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pgdb"
 }
